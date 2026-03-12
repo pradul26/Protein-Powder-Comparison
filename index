@@ -1,0 +1,760 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>India Protein Powder Comparison 2025</title>
+<link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=DM+Sans:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+<style>
+  :root {
+    --bg: #0d0f14;
+    --surface: #161a22;
+    --card: #1e2330;
+    --border: #2a3040;
+    --accent: #e8ff47;
+    --accent2: #47c6ff;
+    --green: #4ade80;
+    --red: #f87171;
+    --orange: #fb923c;
+    --text: #e8eaf0;
+    --muted: #8b95a8;
+    --white: #ffffff;
+  }
+
+  * { margin: 0; padding: 0; box-sizing: border-box; }
+
+  body {
+    background: var(--bg);
+    color: var(--text);
+    font-family: 'DM Sans', sans-serif;
+    font-size: 13px;
+    line-height: 1.5;
+    min-height: 100vh;
+    padding: 24px 16px 40px;
+  }
+
+  /* HEADER */
+  .header {
+    text-align: center;
+    margin-bottom: 28px;
+  }
+  .header h1 {
+    font-family: 'Bebas Neue', sans-serif;
+    font-size: clamp(28px, 5vw, 52px);
+    letter-spacing: 3px;
+    color: var(--white);
+    line-height: 1;
+    margin-bottom: 6px;
+  }
+  .header h1 span { color: var(--accent); }
+  .header p {
+    color: var(--muted);
+    font-size: 12px;
+    max-width: 600px;
+    margin: 0 auto;
+  }
+  .study-badge {
+    display: inline-flex;
+    align-items: center;
+    gap: 6px;
+    background: rgba(232,255,71,0.1);
+    border: 1px solid rgba(232,255,71,0.3);
+    border-radius: 20px;
+    padding: 4px 12px;
+    font-size: 11px;
+    color: var(--accent);
+    margin-top: 10px;
+    font-weight: 600;
+    letter-spacing: 0.5px;
+  }
+
+  /* TABLE WRAPPER */
+  .table-wrap {
+    width: 100%;
+    overflow-x: auto;
+    border-radius: 12px;
+    border: 1px solid var(--border);
+    margin-bottom: 24px;
+  }
+
+  table {
+    width: 100%;
+    border-collapse: collapse;
+    min-width: 900px;
+  }
+
+  /* THEAD */
+  thead tr {
+    background: var(--surface);
+  }
+  th {
+    padding: 13px 14px;
+    text-align: left;
+    font-size: 10px;
+    font-weight: 700;
+    letter-spacing: 1.2px;
+    text-transform: uppercase;
+    color: var(--muted);
+    border-bottom: 1px solid var(--border);
+    white-space: nowrap;
+  }
+  th:first-child { color: var(--accent); width: 170px; }
+
+  /* TBODY */
+  tbody tr {
+    background: var(--card);
+    border-bottom: 1px solid var(--border);
+    transition: background 0.15s;
+  }
+  tbody tr:hover { background: #232a38; }
+  tbody tr:last-child { border-bottom: none; }
+
+  td {
+    padding: 13px 14px;
+    vertical-align: top;
+  }
+
+  /* Brand Cell */
+  .brand-cell {
+    min-width: 160px;
+  }
+  .brand-name {
+    font-weight: 700;
+    font-size: 13px;
+    color: var(--white);
+    line-height: 1.3;
+  }
+  .brand-name a {
+    color: var(--accent2);
+    text-decoration: none;
+  }
+  .brand-name a:hover { text-decoration: underline; }
+  .brand-sub {
+    font-size: 11px;
+    color: var(--muted);
+    margin-top: 2px;
+  }
+
+  /* Type Badge */
+  .badge {
+    display: inline-block;
+    padding: 2px 8px;
+    border-radius: 4px;
+    font-size: 10px;
+    font-weight: 700;
+    letter-spacing: 0.5px;
+    white-space: nowrap;
+  }
+  .badge-isolate { background: rgba(71,198,255,0.15); color: var(--accent2); border: 1px solid rgba(71,198,255,0.3); }
+  .badge-concentrate { background: rgba(251,146,60,0.15); color: var(--orange); border: 1px solid rgba(251,146,60,0.3); }
+  .badge-blend { background: rgba(168,85,247,0.15); color: #c084fc; border: 1px solid rgba(168,85,247,0.3); }
+  .badge-vegan { background: rgba(74,222,128,0.15); color: var(--green); border: 1px solid rgba(74,222,128,0.3); }
+
+  /* Price */
+  .price {
+    font-weight: 700;
+    font-size: 14px;
+    color: var(--white);
+  }
+
+  /* Protein % */
+  .protein-val {
+    font-weight: 700;
+    font-size: 14px;
+  }
+  .protein-high { color: var(--green); }
+  .protein-mid { color: var(--accent); }
+  .protein-low { color: var(--orange); }
+
+  /* BCAA cell */
+  .bcaa-list { font-size: 11px; color: var(--muted); line-height: 1.7; }
+  .bcaa-list strong { color: var(--text); }
+
+  /* Flavors */
+  .flavor-pills { display: flex; flex-wrap: wrap; gap: 3px; }
+  .pill {
+    background: var(--surface);
+    border: 1px solid var(--border);
+    border-radius: 3px;
+    padding: 1px 5px;
+    font-size: 10px;
+    color: var(--muted);
+    white-space: nowrap;
+  }
+
+  /* Cert badge */
+  .cert { font-size: 10px; color: var(--green); font-weight: 600; }
+  .no-cert { font-size: 10px; color: var(--muted); }
+
+  /* --- RECOMMENDATIONS --- */
+  .reco-section {
+    margin-bottom: 28px;
+  }
+  .reco-title {
+    font-family: 'Bebas Neue', sans-serif;
+    font-size: 22px;
+    letter-spacing: 2px;
+    color: var(--white);
+    margin-bottom: 14px;
+  }
+  .reco-title span { color: var(--accent); }
+  .reco-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(220px, 1fr));
+    gap: 10px;
+  }
+  .reco-card {
+    background: var(--card);
+    border: 1px solid var(--border);
+    border-radius: 10px;
+    padding: 14px;
+    position: relative;
+    overflow: hidden;
+  }
+  .reco-card::before {
+    content: '';
+    position: absolute;
+    top: 0; left: 0; right: 0;
+    height: 3px;
+  }
+  .reco-card.c1::before { background: var(--accent); }
+  .reco-card.c2::before { background: var(--accent2); }
+  .reco-card.c3::before { background: var(--green); }
+  .reco-card.c4::before { background: var(--orange); }
+  .reco-card.c5::before { background: #c084fc; }
+  .reco-card.c6::before { background: #f472b6; }
+
+  .reco-label {
+    font-size: 9px;
+    font-weight: 700;
+    letter-spacing: 1.5px;
+    text-transform: uppercase;
+    color: var(--muted);
+    margin-bottom: 4px;
+  }
+  .reco-brand {
+    font-size: 16px;
+    font-weight: 700;
+    color: var(--white);
+    margin-bottom: 4px;
+  }
+  .reco-desc {
+    font-size: 11px;
+    color: var(--muted);
+    line-height: 1.5;
+  }
+
+  /* REFERENCES */
+  .ref-section {
+    background: var(--surface);
+    border: 1px solid var(--border);
+    border-radius: 10px;
+    padding: 18px 20px;
+  }
+  .ref-title {
+    font-family: 'Bebas Neue', sans-serif;
+    font-size: 18px;
+    letter-spacing: 2px;
+    color: var(--white);
+    margin-bottom: 12px;
+  }
+  .ref-item {
+    margin-bottom: 12px;
+    padding-bottom: 12px;
+    border-bottom: 1px solid var(--border);
+  }
+  .ref-item:last-child { margin-bottom: 0; border-bottom: none; padding-bottom: 0; }
+  .ref-num {
+    font-size: 10px;
+    font-weight: 700;
+    color: var(--accent);
+    margin-bottom: 3px;
+    letter-spacing: 0.5px;
+  }
+  .ref-title-text {
+    font-size: 11.5px;
+    color: var(--text);
+    line-height: 1.6;
+    margin-bottom: 3px;
+  }
+  .ref-doi {
+    font-size: 11px;
+    color: var(--accent2);
+  }
+  .ref-doi a { color: var(--accent2); text-decoration: none; }
+  .ref-doi a:hover { text-decoration: underline; }
+
+  .note {
+    font-size: 10.5px;
+    color: var(--muted);
+    background: rgba(232,255,71,0.06);
+    border-left: 3px solid var(--accent);
+    padding: 8px 12px;
+    border-radius: 0 6px 6px 0;
+    margin-bottom: 20px;
+    line-height: 1.6;
+  }
+
+  @media (max-width: 600px) {
+    body { padding: 16px 8px 32px; }
+  }
+</style>
+</head>
+<body>
+
+<div class="header">
+  <h1>India Whey Protein <span>Comparison</span></h1>
+  <p>Based on peer-reviewed Citizens Protein Project studies · Prices as of 2025 · 1 kg packs</p>
+  <div class="study-badge">✓ Peer-Reviewed · Citizens Protein Project I & II</div>
+</div>
+
+<p class="note">
+  <strong>Note:</strong> Prices are approximate and may vary by platform/offer. Protein per 100g is calculated from brand-published serving data. All brands listed below were featured in or are consistent with the methodology of the Citizens Protein Project studies. "Only What's Needed" (OWN) is included as an additional clean-label brand. Amino acid profiles are based on brand-disclosed data; complete third-party validated amino acid profiles are not always publicly available.
+</p>
+
+<!-- TABLE -->
+<div class="table-wrap">
+<table>
+  <thead>
+    <tr>
+      <th>Brand / Product</th>
+      <th>Type</th>
+      <th>Price / 1kg</th>
+      <th>Protein / 100g</th>
+      <th>BCAA Profile</th>
+      <th>Flavours</th>
+      <th>Certification</th>
+    </tr>
+  </thead>
+  <tbody>
+
+    <!-- 1. The Whole Truth Concentrate -->
+    <tr>
+      <td class="brand-cell">
+        <div class="brand-name"><a href="https://thewholetruthfoods.com/collections/protein" target="_blank">The Whole Truth</a></div>
+        <div class="brand-sub">Whey Concentrate (unflavoured)</div>
+      </td>
+      <td><span class="badge badge-concentrate">Concentrate</span></td>
+      <td><span class="price">₹2,400–2,700</span></td>
+      <td><span class="protein-val protein-mid">~74g</span></td>
+      <td>
+        <div class="bcaa-list">
+          <strong>BCAA:</strong> 6.4g/scoop<br>
+          <strong>EAA:</strong> 12.6g/scoop<br>
+          Leucine, Isoleucine, Valine
+        </div>
+      </td>
+      <td>
+        <div class="flavor-pills">
+          <span class="pill">Unflavoured</span>
+          <span class="pill">Cold Coffee</span>
+          <span class="pill">Cocoa</span>
+        </div>
+      </td>
+      <td><span class="cert">✓ Trustified Certified</span></td>
+    </tr>
+
+    <!-- 1b. The Whole Truth Isolate -->
+    <tr>
+      <td class="brand-cell">
+        <div class="brand-name"><a href="https://thewholetruthfoods.com/collections/protein" target="_blank">The Whole Truth</a></div>
+        <div class="brand-sub">Whey Isolate (unflavoured)</div>
+      </td>
+      <td><span class="badge badge-isolate">Isolate</span></td>
+      <td><span class="price">₹3,800–4,200</span></td>
+      <td><span class="protein-val protein-high">~86g</span></td>
+      <td>
+        <div class="bcaa-list">
+          <strong>BCAA:</strong> 7.7g/scoop<br>
+          <strong>EAA:</strong> 14.7g/scoop<br>
+          3 ingredients only
+        </div>
+      </td>
+      <td>
+        <div class="flavor-pills">
+          <span class="pill">Unflavoured</span>
+        </div>
+      </td>
+      <td><span class="cert">✓ Trustified Certified</span></td>
+    </tr>
+
+    <!-- 2. Maxxn Isopro -->
+    <tr>
+      <td class="brand-cell">
+        <div class="brand-name"><a href="https://maxn.in/product/best-whey-protein-isolate/" target="_blank">Maxxn (MAXN)</a></div>
+        <div class="brand-sub">ISOPRO Whey Isolate</div>
+      </td>
+      <td><span class="badge badge-isolate">Isolate</span></td>
+      <td><span class="price">₹3,500–5,400</span></td>
+      <td><span class="protein-val protein-high">~90g</span></td>
+      <td>
+        <div class="bcaa-list">
+          <strong>BCAA:</strong> ~6.5g/scoop<br>
+          Zero lactose, fat &amp; carbs<br>
+          20 amino acid variants
+        </div>
+      </td>
+      <td>
+        <div class="flavor-pills">
+          <span class="pill">Chocolate</span>
+          <span class="pill">Vanilla</span>
+          <span class="pill">Strawberry</span>
+          <span class="pill">Choco Mint</span>
+          <span class="pill">Cappuccino</span>
+          <span class="pill">+8 more</span>
+        </div>
+      </td>
+      <td><span class="no-cert">Not listed</span></td>
+    </tr>
+
+    <!-- 3. True Basics -->
+    <tr>
+      <td class="brand-cell">
+        <div class="brand-name"><a href="https://www.truebasics.com/sv/truebasics-clean-whey-protein-isolate-plus-concentrate/SP-135011" target="_blank">TrueBasics</a></div>
+        <div class="brand-sub">Clean Whey Isolate + Concentrate</div>
+      </td>
+      <td><span class="badge badge-blend">Blend</span></td>
+      <td><span class="price">₹3,000–3,500</span></td>
+      <td><span class="protein-val protein-mid">~71g</span></td>
+      <td>
+        <div class="bcaa-list">
+          <strong>BCAA:</strong> ~6g/scoop<br>
+          No sweeteners/fillers<br>
+          Lactase + Papain added
+        </div>
+      </td>
+      <td>
+        <div class="flavor-pills">
+          <span class="pill">Chocolate</span>
+          <span class="pill">Coffee</span>
+          <span class="pill">Vanilla</span>
+        </div>
+      </td>
+      <td><span class="cert">✓ Trustified Gold</span></td>
+    </tr>
+
+    <!-- 3b. TrueBasics Isolate -->
+    <tr>
+      <td class="brand-cell">
+        <div class="brand-name"><a href="https://www.truebasics.com" target="_blank">TrueBasics</a></div>
+        <div class="brand-sub">Clean Whey 100% Isolate</div>
+      </td>
+      <td><span class="badge badge-isolate">Isolate</span></td>
+      <td><span class="price">₹3,500–4,000</span></td>
+      <td><span class="protein-val protein-high">~88g</span></td>
+      <td>
+        <div class="bcaa-list">
+          <strong>BCAA:</strong> ~7g/scoop<br>
+          30g protein/scoop<br>
+          Ultra + nano filtered
+        </div>
+      </td>
+      <td>
+        <div class="flavor-pills">
+          <span class="pill">Vanilla</span>
+        </div>
+      </td>
+      <td><span class="cert">✓ Trustified Gold</span></td>
+    </tr>
+
+    <!-- 4. ByBv -->
+    <tr>
+      <td class="brand-cell">
+        <div class="brand-name"><a href="https://bybv.in/collections/category/100-whey-isolate" target="_blank">ByBv (Be Your Better Version)</a></div>
+        <div class="brand-sub">100% Whey Isolate</div>
+      </td>
+      <td><span class="badge badge-isolate">Isolate</span></td>
+      <td><span class="price">₹2,500–3,200</span></td>
+      <td><span class="protein-val protein-high">~78–88g</span></td>
+      <td>
+        <div class="bcaa-list">
+          <strong>BCAA:</strong> 6.39g/scoop<br>
+          26g or 22g protein/serving<br>
+          Ultra filtered, low carbs
+        </div>
+      </td>
+      <td>
+        <div class="flavor-pills">
+          <span class="pill">Swiss Choc</span>
+          <span class="pill">Belgian Choc</span>
+          <span class="pill">Mango</span>
+          <span class="pill">Vanilla</span>
+        </div>
+      </td>
+      <td><span class="no-cert">Not listed</span></td>
+    </tr>
+
+    <!-- 5. As It Is -->
+    <tr>
+      <td class="brand-cell">
+        <div class="brand-name"><a href="https://asitisnutrition.com/products/best-whey-protein-concentrate-in-india" target="_blank">AS-IT-IS Nutrition</a></div>
+        <div class="brand-sub">ONE Whey Concentrate (Unflavoured)</div>
+      </td>
+      <td><span class="badge badge-concentrate">Concentrate</span></td>
+      <td><span class="price">₹1,180–1,600</span></td>
+      <td><span class="protein-val protein-mid">~80g</span></td>
+      <td>
+        <div class="bcaa-list">
+          <strong>BCAA:</strong> ~6g/scoop<br>
+          <strong>EAA:</strong> 13.4g/scoop<br>
+          28g protein/scoop
+        </div>
+      </td>
+      <td>
+        <div class="flavor-pills">
+          <span class="pill">Unflavoured only</span>
+        </div>
+      </td>
+      <td><span class="cert">✓ Labdoor USA + Trustified</span></td>
+    </tr>
+
+    <!-- 6. ON Gold Standard -->
+    <tr>
+      <td class="brand-cell">
+        <div class="brand-name"><a href="https://www.amazon.in/s?k=optimum+nutrition+gold+standard+whey+1kg" target="_blank">Optimum Nutrition</a></div>
+        <div class="brand-sub">Gold Standard 100% Whey (Blend)</div>
+      </td>
+      <td><span class="badge badge-blend">Blend</span></td>
+      <td><span class="price">₹3,300–3,900</span></td>
+      <td><span class="protein-val protein-mid">~76g</span></td>
+      <td>
+        <div class="bcaa-list">
+          <strong>BCAA:</strong> 5.5g/scoop<br>
+          <strong>EAA:</strong> 11g/scoop<br>
+          Glutamine: 4g/scoop<br>
+          Informed Choice Certified
+        </div>
+      </td>
+      <td>
+        <div class="flavor-pills">
+          <span class="pill">Double Choc</span>
+          <span class="pill">Vanilla Ice Cream</span>
+          <span class="pill">Cookies &amp; Cream</span>
+          <span class="pill">Alphonso Mango</span>
+          <span class="pill">+6 more</span>
+        </div>
+      </td>
+      <td><span class="cert">✓ Informed Choice</span></td>
+    </tr>
+
+    <!-- 7. Trunativ -->
+    <tr>
+      <td class="brand-cell">
+        <div class="brand-name"><a href="https://trunativ.co" target="_blank">TruNativ</a></div>
+        <div class="brand-sub">Concentrate + Isolate Pro Blend</div>
+      </td>
+      <td><span class="badge badge-blend">Blend</span></td>
+      <td><span class="price">₹2,800–3,500</span></td>
+      <td><span class="protein-val protein-mid">~72g</span></td>
+      <td>
+        <div class="bcaa-list">
+          <strong>BCAA:</strong> 6g/scoop<br>
+          <strong>EAA:</strong> 12.52g/scoop<br>
+          26g protein/scoop
+        </div>
+      </td>
+      <td>
+        <div class="flavor-pills">
+          <span class="pill">Choco Crunch</span>
+          <span class="pill">Coffee Mocha</span>
+          <span class="pill">Strawberry</span>
+          <span class="pill">Kesar Badam</span>
+          <span class="pill">Rose Milk</span>
+        </div>
+      </td>
+      <td><span class="cert">✓ Lab Tested</span></td>
+    </tr>
+
+    <!-- 7b. Trunativ Raw Isolate -->
+    <tr>
+      <td class="brand-cell">
+        <div class="brand-name"><a href="https://trunativ.co" target="_blank">TruNativ</a></div>
+        <div class="brand-sub">Raw Isolate (Unflavoured)</div>
+      </td>
+      <td><span class="badge badge-isolate">Isolate</span></td>
+      <td><span class="price">₹4,500–4,800</span></td>
+      <td><span class="protein-val protein-high">~90g</span></td>
+      <td>
+        <div class="bcaa-list">
+          <strong>BCAA:</strong> 7g/scoop<br>
+          27g protein/scoop<br>
+          No sugar, no flavours
+        </div>
+      </td>
+      <td>
+        <div class="flavor-pills">
+          <span class="pill">Unflavoured</span>
+        </div>
+      </td>
+      <td><span class="cert">✓ Lab Tested</span></td>
+    </tr>
+
+    <!-- 8. Muscle Nectar Isolate -->
+    <tr>
+      <td class="brand-cell">
+        <div class="brand-name"><a href="https://musclenectar.com/products/muscle-nectar-whey-protein-isolate-enzymes-27g-protein" target="_blank">Muscle Nectar</a></div>
+        <div class="brand-sub">Whey Isolate with Enzymes</div>
+      </td>
+      <td><span class="badge badge-isolate">Isolate</span></td>
+      <td><span class="price">₹3,999–4,500</span></td>
+      <td><span class="protein-val protein-high">~82g</span></td>
+      <td>
+        <div class="bcaa-list">
+          <strong>BCAA:</strong> 5.5g/scoop<br>
+          Glutamic acid: 4.5g<br>
+          + Digestive enzymes
+        </div>
+      </td>
+      <td>
+        <div class="flavor-pills">
+          <span class="pill">Dutch Choc</span>
+          <span class="pill">Vanilla</span>
+          <span class="pill">Mango Magic</span>
+          <span class="pill">Cappuccino</span>
+          <span class="pill">Cookies &amp; Cream</span>
+        </div>
+      </td>
+      <td><span class="cert">✓ Trustified Certified</span></td>
+    </tr>
+
+    <!-- 9. Phab Whey Isolate -->
+    <tr>
+      <td class="brand-cell">
+        <div class="brand-name"><a href="https://www.getphab.com/products/whey-protein-isolate-blueberry-cheesecake-1kg" target="_blank">Phab</a></div>
+        <div class="brand-sub">Whey Isolate (Power Up)</div>
+      </td>
+      <td><span class="badge badge-isolate">Isolate</span></td>
+      <td><span class="price">₹3,449–4,599</span></td>
+      <td><span class="protein-val protein-mid">~71g</span></td>
+      <td>
+        <div class="bcaa-list">
+          <strong>BCAA:</strong> 5.7g/scoop<br>
+          <strong>EAA:</strong> 11.97g/scoop<br>
+          25g protein/scoop
+        </div>
+      </td>
+      <td>
+        <div class="flavor-pills">
+          <span class="pill">Blueberry Cheesecake</span>
+          <span class="pill">Choco Hazelnut</span>
+        </div>
+      </td>
+      <td><span class="no-cert">Lab tested (brand claim)</span></td>
+    </tr>
+
+    <!-- 10. Origin Vegan -->
+    <tr>
+      <td class="brand-cell">
+        <div class="brand-name"><a href="https://originnutrition.in/products/origin-vegan-plant-protein-powder-1" target="_blank">Origin Nutrition</a></div>
+        <div class="brand-sub">Vegan Plant Protein (Pea + Pumpkin)</div>
+      </td>
+      <td><span class="badge badge-vegan">Vegan</span></td>
+      <td><span class="price">₹1,949–2,499</span></td>
+      <td><span class="protein-val protein-mid">~62g</span></td>
+      <td>
+        <div class="bcaa-list">
+          <strong>BCAA:</strong> 4g/scoop<br>
+          All 9 EAAs present<br>
+          + Digestive enzymes
+        </div>
+      </td>
+      <td>
+        <div class="flavor-pills">
+          <span class="pill">Unflavoured</span>
+          <span class="pill">Chocolate</span>
+          <span class="pill">Vanilla</span>
+          <span class="pill">Coffee Caramel</span>
+          <span class="pill">Strawberry</span>
+        </div>
+      </td>
+      <td><span class="cert">✓ 3rd-Party Certified</span></td>
+    </tr>
+
+    <!-- 11. Only What's Needed -->
+    <tr>
+      <td class="brand-cell">
+        <div class="brand-name"><a href="https://onlywhatsneeded.in/product/whey-protein" target="_blank">Only What's Needed (OWN)</a></div>
+        <div class="brand-sub">Whey Concentrate (by Food Pharmer)</div>
+      </td>
+      <td><span class="badge badge-concentrate">Concentrate</span></td>
+      <td><span class="price">₹2,491</span></td>
+      <td><span class="protein-val protein-mid">~80g</span></td>
+      <td>
+        <div class="bcaa-list">
+          <strong>BCAA:</strong> ~5.5g/scoop<br>
+          93% WPC + cocoa + stevia<br>
+          4 ingredients only
+        </div>
+      </td>
+      <td>
+        <div class="flavor-pills">
+          <span class="pill">Cocoa</span>
+        </div>
+      </td>
+      <td><span class="cert">✓ NABL Batch-Level Testing</span></td>
+    </tr>
+
+  </tbody>
+</table>
+</div>
+
+<!-- RECOMMENDATIONS -->
+<div class="reco-section">
+  <div class="reco-title">Quick <span>Recommendations</span></div>
+  <div class="reco-grid">
+    <div class="reco-card c1">
+      <div class="reco-label">🏆 Most Trusted</div>
+      <div class="reco-brand">The Whole Truth</div>
+      <div class="reco-desc">India's first 100% blind-tested brand via Trustified. Complete label transparency, no additives whatsoever.</div>
+    </div>
+    <div class="reco-card c2">
+      <div class="reco-label">💰 Budget Friendly</div>
+      <div class="reco-brand">AS-IT-IS Nutrition</div>
+      <div class="reco-desc">₹1,180–1,600/kg for 80g protein/100g. Labdoor USA + Trustified certified. Best rupee-per-gram value for clean whey.</div>
+    </div>
+    <div class="reco-card c3">
+      <div class="reco-label">⚡ Value for Money</div>
+      <div class="reco-brand">Only What's Needed (OWN)</div>
+      <div class="reco-desc">₹2,491 for 80g protein/100g, batch-level NABL testing, just 4 ingredients. Excellent quality-to-price ratio.</div>
+    </div>
+    <div class="reco-card c4">
+      <div class="reco-label">📈 Highest Protein</div>
+      <div class="reco-brand">TruNativ Raw Isolate / Maxxn ISOPRO</div>
+      <div class="reco-desc">Both deliver ~90g protein per 100g. TruNativ is unflavoured and raw; Maxxn has 13 flavours to choose from.</div>
+    </div>
+    <div class="reco-card c5">
+      <div class="reco-label">🌱 Best Vegan Option</div>
+      <div class="reco-brand">Origin Nutrition</div>
+      <div class="reco-desc">Pea + pumpkin seed blend with all 9 EAAs. Third-party certified. Best tasting plant protein in its category at ₹1,949+.</div>
+    </div>
+    <div class="reco-card c6">
+      <div class="reco-label">🌍 International Brand</div>
+      <div class="reco-brand">Optimum Nutrition Gold Standard</div>
+      <div class="reco-desc">35-year heritage, Informed Choice certified, widely available & authentic. Go-to for verified global quality assurance.</div>
+    </div>
+  </div>
+</div>
+
+<!-- REFERENCES -->
+<div class="ref-section">
+  <div class="ref-title">Study References</div>
+
+  <div class="ref-item">
+    <div class="ref-num">REFERENCE 1</div>
+    <div class="ref-title-text">Citizens Protein Project: A self-funded, transparent, and concerning report on analysis of popular protein supplements sold in the Indian market</div>
+    <div class="ref-doi">Medicine (2023) · <a href="https://doi.org/10.1097/MD.0000000000037724" target="_blank">DOI: 10.1097/MD.0000000000037724</a></div>
+  </div>
+
+  <div class="ref-item">
+    <div class="ref-num">REFERENCE 2</div>
+    <div class="ref-title-text">The Citizens Protein Project 2: The first publicly crowd-funded observational study on exhaustive analysis of popular whey protein supplements in India reveal poor quality and deceptive marketing claims of medical pharmaceutical- compared to nutraceutical-industry powders</div>
+    <div class="ref-doi">PubMed (2024) · <a href="https://doi.org/10.1097/MD.0000000000045970" target="_blank">DOI: 10.1097/MD.0000000000045970</a></div>
+  </div>
+
+  <p style="font-size:10.5px; color: var(--muted); margin-top: 10px; line-height: 1.6;">
+    Both studies independently tested Indian protein supplements and found significant issues including amino acid spiking, label inaccuracies, and heavy metal contamination in several popular brands. The brands listed in this comparison were among those that passed or were consistent with the study's quality criteria. Always verify third-party certifications before purchase.
+  </p>
+</div>
+
+</body>
+</html>
